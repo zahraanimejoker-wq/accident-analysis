@@ -1,0 +1,12 @@
+# -*- coding: utf-8 -*-
+"""
+Created on Wed Dec  2 21:03:03 2026
+
+@author: Lenovo
+"""
+
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
